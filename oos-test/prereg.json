@@ -1,0 +1,42 @@
+{
+ "navn": "Utvalgsfri test A – svenske aksjer utenfor opprinnelig univers",
+ "dato": "2026-12-14",
+ "univers": {
+  "fil": "universe_A.txt",
+  "antall_tickere": 365,
+  "sha256": "ff41bd6212a094010772fc8d20382ad49804ff653ae1ab6b688aafe2c5f91fc1",
+  "kilde": "stockanalysis.com/list/nasdaq-stockholm topp 500 etter markedsverdi, minus utenlandske hovednoteringer og alle selskaper i tickers.txt/extra.txt"
+ },
+ "regler": {
+  "momentum": "P(j-21)/P(j-252)-1",
+  "trendfilter": "P(j) > SMA200",
+  "markedsfilter": "likevektet indeks av universet > sitt SMA200, ellers 100 % kontanter",
+  "posisjoner": 10,
+  "vekt": 0.1,
+  "buffer_rang": 20,
+  "rebalansering": "siste handelsdag i måneden, handel på sluttkurs neste dag",
+  "likviditet_min_nok_per_dag": 5000000.0,
+  "min_historikk_dager": 260,
+  "kurtasje": 0.0015,
+  "valutapaaslag": 0.0025,
+  "kontantrente": 0.0,
+  "start": "2006-01-01"
+ },
+ "vask": {
+  "fx": "verdi utenfor ±6 % av sentrert 9-dagers median fjernes",
+  "spike": "|r|>35 % og reversering >25 % neste dag -> 0",
+  "maks_dagsavkastning": 0.5
+ },
+ "suksesskriterier": {
+  "K1": "meravkastning mot likevekt >= 3 pp/år",
+  "K2": "t >= 2.0 og bootstrap nedre grense > 0",
+  "K3": "CAGR > markedsindeks med utbytte",
+  "K4": "største fall <= likevektens",
+  "K5": "positiv meravkastning i >= 3 av 5 delperioder",
+  "K6": "positiv meravkastning i >= 80 % av robusthetsvariantene"
+ },
+ "referanse_nordisk": {
+  "cagr": 0.221,
+  "likevekt": 0.109
+ }
+}
