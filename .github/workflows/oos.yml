@@ -1,0 +1,26 @@
+name: Hent testdata (univers A)
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: hent-kurser
+  cancel-in-progress: false
+jobs:
+  oos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install yfinance pandas
+      - run: python oos_fetch.py
+      - run: |
+          git config user.name "kurs-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add oos-test/
+          git commit -m "Testdata univers A $(date -u +%F)" || echo "ingen endringer"
+          git pull --rebase || true
+          git push
