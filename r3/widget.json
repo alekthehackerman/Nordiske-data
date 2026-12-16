@@ -1,0 +1,170 @@
+{
+ "at": "2026-12-16T21:14:44Z",
+ "day": "2026-12-16",
+ "exec": "2026-12-17",
+ "total": 100000,
+ "ret": 0.0,
+ "bench": 0.0,
+ "cash": 100000,
+ "headline": "15 ordre til 17.12",
+ "summary": "15 ordre til åpning 17.12. Etterpå holdes 15 aksjer til neste bytte 04.01.",
+ "rows": [
+  {
+   "tk": "2020",
+   "name": "2020 Bulkers",
+   "act": "buy",
+   "qty": 372,
+   "val": 6648,
+   "pl": 0,
+   "note": "Startbeholdning"
+  },
+  {
+   "tk": "B2I",
+   "name": "B2 Impact",
+   "act": "buy",
+   "qty": 280,
+   "val": 6650,
+   "pl": 0,
+   "note": "Startbeholdning"
+  },
+  {
+   "tk": "ENDUR",
+   "name": "Endúr",
+   "act": "buy",
+   "qty": 43,
+   "val": 6648,
+   "pl": 0,
+   "note": "Startbeholdning"
+  },
+  {
+   "tk": "GOD",
+   "name": "Goodtech",
+   "act": "buy",
+   "qty": 408,
+   "val": 6650,
+   "pl": 0,
+   "note": "Startbeholdning"
+  },
+  {
+   "tk": "HSHP",
+   "name": "Himalaya Shipping",
+   "act": "buy",
+   "qty": 42,
+   "val": 6544,
+   "pl": 0,
+   "note": "Startbeholdning"
+  },
+  {
+   "tk": "HUNT",
+   "name": "Hunter Group",
+   "act": "buy",
+   "qty": 240,
+   "val": 6648,
+   "pl": 0,
+   "note": "Startbeholdning"
+  },
+  {
+   "tk": "MORLD",
+   "name": "Moreld",
+   "act": "buy",
+   "qty": 222,
+   "val": 6649,
+   "pl": 0,
+   "note": "Startbeholdning"
+  },
+  {
+   "tk": "NKR",
+   "name": "Nekkar",
+   "act": "buy",
+   "qty": 299,
+   "val": 6638,
+   "pl": 0,
+   "note": "Startbeholdning"
+  },
+  {
+   "tk": "OET",
+   "name": "Okeanis Eco Tanker",
+   "act": "buy",
+   "qty": 8,
+   "val": 6056,
+   "pl": 0,
+   "note": "Startbeholdning"
+  },
+  {
+   "tk": "OKEA",
+   "name": "Okea",
+   "act": "buy",
+   "qty": 142,
+   "val": 6653,
+   "pl": 0,
+   "note": "Startbeholdning"
+  },
+  {
+   "tk": "PLT",
+   "name": "Polight",
+   "act": "buy",
+   "qty": 466,
+   "val": 6654,
+   "pl": 0,
+   "note": "Startbeholdning"
+  },
+  {
+   "tk": "SB1NO",
+   "name": "Sparebank 1 Sør-No",
+   "act": "buy",
+   "qty": 30,
+   "val": 6600,
+   "pl": 0,
+   "note": "Startbeholdning"
+  },
+  {
+   "tk": "SMOP",
+   "name": "Smartoptics Group",
+   "act": "buy",
+   "qty": 105,
+   "val": 6615,
+   "pl": 0,
+   "note": "Startbeholdning"
+  },
+  {
+   "tk": "WWI",
+   "name": "Wilh. Wilhelmsen A",
+   "act": "buy",
+   "qty": 7,
+   "val": 6482,
+   "pl": 0,
+   "note": "Startbeholdning"
+  },
+  {
+   "tk": "WWIB",
+   "name": "Wilh. Wilhelmsen B",
+   "act": "buy",
+   "qty": 7,
+   "val": 6328,
+   "pl": 0,
+   "note": "Startbeholdning"
+  }
+ ],
+ "hist": [],
+ "next_rebalance": "2026-12-30",
+ "universe": 121,
+ "buffer": 36,
+ "preview_out": [],
+ "preview_in": [
+  "BWLPG",
+  "CMBTO",
+  "ENDUR",
+  "GOD",
+  "HAFNI",
+  "HUNT",
+  "MORLD",
+  "NKR",
+  "OET",
+  "PLT",
+  "SMOP",
+  "SNTIA",
+  "SUBC",
+  "VTURA",
+  "WWIB"
+ ]
+}
