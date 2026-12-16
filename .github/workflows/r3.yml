@@ -1,0 +1,32 @@
+name: R3 papirhandel
+on:
+  schedule:
+    # Oslo stenger 16:25 norsk tid. Flere forsøk fordi GitHub ofte forsinker planlagte jobber.
+    - cron: "41 16 * * 1-5"
+    - cron: "19 18 * * 1-5"
+    - cron: "53 19 * * 1-5"
+    - cron: "37 21 * * 1-5"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: hent-kurser
+  cancel-in-progress: false
+jobs:
+  r3:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install yfinance pandas numpy
+      - run: python r3/r3_motor.py
+      - run: |
+          git config user.name "kurs-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add r3/
+          git commit -m "R3 $(date -u +%F-%H%M)" || echo "ingen endringer"
+          git pull --rebase || true
+          git push
