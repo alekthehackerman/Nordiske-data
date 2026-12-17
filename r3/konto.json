@@ -1,8 +1,79 @@
 {
  "start": "2026-12-17",
  "start_kapital": 100000.0,
- "kontanter": 100000.0,
- "posisjoner": {},
+ "kontanter": 7573.027189999992,
+ "posisjoner": {
+  "B2I.OL": {
+   "antall": 280,
+   "kost": 6673.996,
+   "kjopt": "2026-12-17"
+  },
+  "ENDUR.OL": {
+   "antall": 43,
+   "kost": 6761.1265,
+   "kjopt": "2026-12-17"
+  },
+  "GOD.OL": {
+   "antall": 408,
+   "kost": 6701.2368,
+   "kjopt": "2026-12-17"
+  },
+  "HSHP.OL": {
+   "antall": 42,
+   "kost": 6603.891,
+   "kjopt": "2026-12-17"
+  },
+  "HUNT.OL": {
+   "antall": 240,
+   "kost": 6489.72,
+   "kjopt": "2026-12-17"
+  },
+  "MORLD.OL": {
+   "antall": 222,
+   "kost": 6647.756699999999,
+   "kjopt": "2026-12-17"
+  },
+  "NKR.OL": {
+   "antall": 299,
+   "kost": 6617.811850000001,
+   "kjopt": "2026-12-17"
+  },
+  "OET.OL": {
+   "antall": 8,
+   "kost": 6209.3,
+   "kjopt": "2026-12-17"
+  },
+  "OKEA.OL": {
+   "antall": 142,
+   "kost": 6698.2323,
+   "kjopt": "2026-12-17"
+  },
+  "PLT.OL": {
+   "antall": 466,
+   "kost": 6692.463659999999,
+   "kjopt": "2026-12-17"
+  },
+  "SB1NO.OL": {
+   "antall": 30,
+   "kost": 6624.9225,
+   "kjopt": "2026-12-17"
+  },
+  "SMOP.OL": {
+   "antall": 105,
+   "kost": 6730.08,
+   "kjopt": "2026-12-17"
+  },
+  "WWI.OL": {
+   "antall": 7,
+   "kost": 6561.828,
+   "kjopt": "2026-12-17"
+  },
+  "WWIB.OL": {
+   "antall": 7,
+   "kost": 6414.6075,
+   "kjopt": "2026-12-17"
+  }
+ },
  "ordre": [
   {
    "ticker": "2020.OL",
@@ -11,137 +82,12 @@
    "dato": "2026-12-17",
    "laget": "2026-12-16",
    "grunn": "Startbeholdning",
-   "est_kurs": 17.87
-  },
-  {
-   "ticker": "B2I.OL",
-   "side": "kjøp",
-   "antall": 280,
-   "dato": "2026-12-17",
-   "laget": "2026-12-16",
-   "grunn": "Startbeholdning",
-   "est_kurs": 23.75
-  },
-  {
-   "ticker": "ENDUR.OL",
-   "side": "kjøp",
-   "antall": 43,
-   "dato": "2026-12-17",
-   "laget": "2026-12-16",
-   "grunn": "Startbeholdning",
-   "est_kurs": 154.6
-  },
-  {
-   "ticker": "GOD.OL",
-   "side": "kjøp",
-   "antall": 408,
-   "dato": "2026-12-17",
-   "laget": "2026-12-16",
-   "grunn": "Startbeholdning",
-   "est_kurs": 16.3
-  },
-  {
-   "ticker": "HSHP.OL",
-   "side": "kjøp",
-   "antall": 42,
-   "dato": "2026-12-17",
-   "laget": "2026-12-16",
-   "grunn": "Startbeholdning",
-   "est_kurs": 155.8
-  },
-  {
-   "ticker": "HUNT.OL",
-   "side": "kjøp",
-   "antall": 240,
-   "dato": "2026-12-17",
-   "laget": "2026-12-16",
-   "grunn": "Startbeholdning",
-   "est_kurs": 27.7
-  },
-  {
-   "ticker": "MORLD.OL",
-   "side": "kjøp",
-   "antall": 222,
-   "dato": "2026-12-17",
-   "laget": "2026-12-16",
-   "grunn": "Startbeholdning",
-   "est_kurs": 29.95
-  },
-  {
-   "ticker": "NKR.OL",
-   "side": "kjøp",
-   "antall": 299,
-   "dato": "2026-12-17",
-   "laget": "2026-12-16",
-   "grunn": "Startbeholdning",
-   "est_kurs": 22.2
-  },
-  {
-   "ticker": "OET.OL",
-   "side": "kjøp",
-   "antall": 8,
-   "dato": "2026-12-17",
-   "laget": "2026-12-16",
-   "grunn": "Startbeholdning",
-   "est_kurs": 757.0
-  },
-  {
-   "ticker": "OKEA.OL",
-   "side": "kjøp",
-   "antall": 142,
-   "dato": "2026-12-17",
-   "laget": "2026-12-16",
-   "grunn": "Startbeholdning",
-   "est_kurs": 46.85
-  },
-  {
-   "ticker": "PLT.OL",
-   "side": "kjøp",
-   "antall": 466,
-   "dato": "2026-12-17",
-   "laget": "2026-12-16",
-   "grunn": "Startbeholdning",
-   "est_kurs": 14.28
-  },
-  {
-   "ticker": "SB1NO.OL",
-   "side": "kjøp",
-   "antall": 30,
-   "dato": "2026-12-17",
-   "laget": "2026-12-16",
-   "grunn": "Startbeholdning",
-   "est_kurs": 220.0
-  },
-  {
-   "ticker": "SMOP.OL",
-   "side": "kjøp",
-   "antall": 105,
-   "dato": "2026-12-17",
-   "laget": "2026-12-16",
-   "grunn": "Startbeholdning",
-   "est_kurs": 63.0
-  },
-  {
-   "ticker": "WWI.OL",
-   "side": "kjøp",
-   "antall": 7,
-   "dato": "2026-12-17",
-   "laget": "2026-12-16",
-   "grunn": "Startbeholdning",
-   "est_kurs": 926.0
-  },
-  {
-   "ticker": "WWIB.OL",
-   "side": "kjøp",
-   "antall": 7,
-   "dato": "2026-12-17",
-   "laget": "2026-12-16",
-   "grunn": "Startbeholdning",
-   "est_kurs": 904.0
+   "est_kurs": 17.87,
+   "merknad": "ikke fylt 2026-12-17: mangler åpningskurs"
   }
  ],
- "behandlet_til": null,
- "bench_start": null,
+ "behandlet_til": "2026-12-17",
+ "bench_start": 2056.55005,
  "siste_bytte": "2026-11-30",
  "merknad": "R3 papirhandel. Start med beholdningen fra testen per 30.11.2026."
 }

@@ -1,0 +1,75 @@
+{
+ "start": "2026-12-17",
+ "start_kapital": 100000.0,
+ "kontanter": 13.535716170001251,
+ "posisjoner": {
+  "HUNT.OL": {
+   "antall": 360,
+   "kost": 10563.822,
+   "kjopt": "2026-12-17"
+  },
+  "SMOP.OL": {
+   "antall": 158,
+   "kost": 10380.3472,
+   "kjopt": "2026-12-17"
+  },
+  "OET.OL": {
+   "antall": 13,
+   "kost": 10376.5415,
+   "kjopt": "2026-12-17"
+  },
+  "FRO.OL": {
+   "antall": 23,
+   "kost": 10351.704069655,
+   "kjopt": "2026-12-17"
+  },
+  "DNO.OL": {
+   "antall": 506,
+   "kost": 10266.93734,
+   "kjopt": "2026-12-17"
+  },
+  "WAWI.OL": {
+   "antall": 61,
+   "kost": 10080.0975,
+   "kjopt": "2026-12-17"
+  },
+  "HSHP.OL": {
+   "antall": 64,
+   "kost": 10383.552,
+   "kjopt": "2026-12-17"
+  },
+  "CMBTO.OL": {
+   "antall": 55,
+   "kost": 10377.542449175,
+   "kjopt": "2026-12-17"
+  },
+  "HAUTO.OL": {
+   "antall": 63,
+   "kost": 10177.142850000002,
+   "kjopt": "2026-12-17"
+  },
+  "GOD.OL": {
+   "antall": 419,
+   "kost": 7028.777375,
+   "kjopt": "2026-12-17"
+  }
+ },
+ "ordre": [],
+ "valg": [
+  "HUNT.OL",
+  "SMOP.OL",
+  "OET.OL",
+  "FRO.OL",
+  "DNO.OL",
+  "WAWI.OL",
+  "HSHP.OL",
+  "CMBTO.OL",
+  "HAUTO.OL",
+  "GOD.OL"
+ ],
+ "filter": false,
+ "behandlet_til": "2026-12-17",
+ "bench_start": 2056.55005,
+ "siste_bytte": "2026-11-30",
+ "merknad": "K2 papirhandel. Start med K2-valget per 2026-11-30 (bufferhistorikk fra 2025-01-01)."
+}
