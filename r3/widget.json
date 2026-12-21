@@ -1,13 +1,13 @@
 {
- "at": "2026-12-19T00:54:15Z",
- "day": "2026-12-18",
- "exec": "2026-12-17",
- "total": 102053,
- "ret": 2.05,
- "bench": 2.28,
+ "at": "2026-12-21T21:48:41Z",
+ "day": "2026-12-21",
+ "exec": "2026-12-22",
+ "total": 102560,
+ "ret": 2.56,
+ "bench": 3.13,
  "cash": 7573,
- "headline": "1 ordre til 17.12",
- "summary": "1 ordre til åpning 17.12. Etterpå holdes 15 aksjer til neste bytte 04.01. K2: +0.6 %, 10 aksjer.",
+ "headline": "1 ordre til 22.12",
+ "summary": "1 ordre til åpning 22.12 (venter fra før: 2020, ingen kurs). Neste bytte 30.12 etter stengning, ordre til åpning 04.01. K2: +2.9 %, 10 aksjer.",
  "rows": [
   {
    "tk": "2020",
@@ -23,9 +23,18 @@
    "name": "Hunter Group",
    "act": "hold",
    "qty": 240,
-   "val": 6708,
-   "pl": 3.4,
+   "val": 6576,
+   "pl": 1.3,
    "note": "rang 1/120"
+  },
+  {
+   "tk": "SMOP",
+   "name": "Smartoptics Group",
+   "act": "hold",
+   "qty": 105,
+   "val": 7056,
+   "pl": 4.8,
+   "note": "rang 2/120"
   },
   {
    "tk": "GOD",
@@ -34,15 +43,6 @@
    "qty": 408,
    "val": 7099,
    "pl": 5.9,
-   "note": "rang 2/120"
-  },
-  {
-   "tk": "SMOP",
-   "name": "Smartoptics Group",
-   "act": "hold",
-   "qty": 105,
-   "val": 6951,
-   "pl": 3.3,
    "note": "rang 3/120"
   },
   {
@@ -50,8 +50,8 @@
    "name": "Okeanis Eco Tanker",
    "act": "hold",
    "qty": 8,
-   "val": 6376,
-   "pl": 2.7,
+   "val": 6688,
+   "pl": 7.7,
    "note": "rang 4/120"
   },
   {
@@ -59,8 +59,8 @@
    "name": "Polight",
    "act": "hold",
    "qty": 466,
-   "val": 6664,
-   "pl": -0.4,
+   "val": 6654,
+   "pl": -0.6,
    "note": "rang 5/120"
   },
   {
@@ -68,8 +68,8 @@
    "name": "Moreld",
    "act": "hold",
    "qty": 222,
-   "val": 6727,
-   "pl": 1.2,
+   "val": 6815,
+   "pl": 2.5,
    "note": "rang 6/120"
   },
   {
@@ -77,26 +77,26 @@
    "name": "Wilh. Wilhelmsen B",
    "act": "hold",
    "qty": 7,
-   "val": 6594,
-   "pl": 2.8,
-   "note": "rang 7/120"
+   "val": 6580,
+   "pl": 2.6,
+   "note": "rang 8/120"
   },
   {
    "tk": "ENDUR",
    "name": "Endúr",
    "act": "hold",
    "qty": 43,
-   "val": 7009,
-   "pl": 3.7,
-   "note": "rang 9/120"
+   "val": 6940,
+   "pl": 2.6,
+   "note": "rang 11/120"
   },
   {
    "tk": "NKR",
    "name": "Nekkar",
    "act": "hold",
    "qty": 299,
-   "val": 6728,
-   "pl": 1.7,
+   "val": 6757,
+   "pl": 2.1,
    "note": "rang 14/120"
   },
   {
@@ -104,35 +104,35 @@
    "name": "Okea",
    "act": "hold",
    "qty": 142,
-   "val": 6788,
-   "pl": 1.3,
-   "note": "rang 23/120"
+   "val": 6866,
+   "pl": 2.5,
+   "note": "rang 24/120"
   },
   {
    "tk": "SB1NO",
    "name": "Sparebank 1 Sør-No",
    "act": "hold",
    "qty": 30,
-   "val": 6705,
-   "pl": 1.2,
-   "note": "rang 24/120"
+   "val": 6690,
+   "pl": 1.0,
+   "note": "rang 25/120"
   },
   {
    "tk": "B2I",
    "name": "B2 Impact",
    "act": "hold",
    "qty": 280,
-   "val": 6636,
-   "pl": -0.6,
-   "note": "rang 35/120"
+   "val": 6580,
+   "pl": -1.4,
+   "note": "rang 33/120"
   },
   {
    "tk": "HSHP",
    "name": "Himalaya Shipping",
    "act": "warn",
    "qty": 42,
-   "val": 6804,
-   "pl": 3.0,
+   "val": 6930,
+   "pl": 4.9,
    "note": "Rang 38 > 36"
   },
   {
@@ -140,17 +140,17 @@
    "name": "Wilh. Wilhelmsen A",
    "act": "warn",
    "qty": 7,
-   "val": 6692,
-   "pl": 2.0,
-   "note": "Rang 55 > 36"
+   "val": 6755,
+   "pl": 2.9,
+   "note": "Rang 56 > 36"
   },
   {
    "tk": "HUNT",
    "name": "Hunter Group",
    "act": "hold",
    "qty": 360,
-   "val": 10062,
-   "pl": -4.8,
+   "val": 9864,
+   "pl": -6.6,
    "note": "K2"
   },
   {
@@ -158,8 +158,8 @@
    "name": "Smartoptics Group",
    "act": "hold",
    "qty": 158,
-   "val": 10460,
-   "pl": 0.8,
+   "val": 10618,
+   "pl": 2.3,
    "note": "K2"
   },
   {
@@ -167,8 +167,8 @@
    "name": "Okeanis Eco Tanker",
    "act": "hold",
    "qty": 13,
-   "val": 10361,
-   "pl": -0.1,
+   "val": 10868,
+   "pl": 4.7,
    "note": "K2"
   },
   {
@@ -176,8 +176,8 @@
    "name": "Frontline",
    "act": "hold",
    "qty": 23,
-   "val": 10589,
-   "pl": 2.3,
+   "val": 11190,
+   "pl": 8.1,
    "note": "K2"
   },
   {
@@ -185,8 +185,8 @@
    "name": "Dno",
    "act": "hold",
    "qty": 506,
-   "val": 10424,
-   "pl": 1.5,
+   "val": 10828,
+   "pl": 5.5,
    "note": "K2"
   },
   {
@@ -194,8 +194,8 @@
    "name": "Wallenius Wilhelms",
    "act": "hold",
    "qty": 61,
-   "val": 10248,
-   "pl": 1.7,
+   "val": 10278,
+   "pl": 2.0,
    "note": "K2"
   },
   {
@@ -203,8 +203,8 @@
    "name": "Himalaya Shipping",
    "act": "hold",
    "qty": 64,
-   "val": 10368,
-   "pl": -0.1,
+   "val": 10560,
+   "pl": 1.7,
    "note": "K2"
   },
   {
@@ -212,8 +212,8 @@
    "name": "Cmb.Tech",
    "act": "hold",
    "qty": 55,
-   "val": 10538,
-   "pl": 1.5,
+   "val": 10923,
+   "pl": 5.3,
    "note": "K2"
   },
   {
@@ -221,8 +221,8 @@
    "name": "Höegh Autoliners",
    "act": "hold",
    "qty": 63,
-   "val": 10294,
-   "pl": 1.2,
+   "val": 10420,
+   "pl": 2.4,
    "note": "K2"
   },
   {
@@ -245,6 +245,11 @@
    "d": "2026-12-18",
    "r": 2.053,
    "b": 2.279
+  },
+  {
+   "d": "2026-12-21",
+   "r": 2.56,
+   "b": 3.135
   }
  ],
  "next_rebalance": "2026-12-30",
@@ -255,10 +260,10 @@
   "WWI"
  ],
  "preview_in": [
+  "CMBTO",
   "SNTIA",
-  "SUBC",
   "VTURA"
  ],
- "k2_total": 100648,
- "k2_ret": 0.65
+ "k2_total": 102853,
+ "k2_ret": 2.85
 }
