@@ -455,15 +455,23 @@ def skriv_widget(K, konto, handler, hist, piv_c, navn):
     neste_bytte = siste_handelsdag_i_mnd(siste.date())
     if neste_bytte <= siste.date() and not konto["ordre"]:
         neste_bytte = siste_handelsdag_i_mnd(neste_handelsdag(siste.date()))
-    exec_d = konto["ordre"][0]["dato"] if konto["ordre"] else neste_handelsdag(siste.date()).isoformat()
+    # Ordre som ikke ble fylt på sin dag (manglende kurs/handelsstans) venter til neste åpning
+    neste_d = neste_handelsdag(siste.date()).isoformat()
+    exec_d = max([o["dato"] for o in konto["ordre"]] + [neste_d]) if konto["ordre"] else neste_d
+    ventende = [o for o in konto["ordre"] if o["dato"] <= siste.date().isoformat()]
     nk = [navn.get(t, t.replace(".OL", "")) for t in inn_naa[:3]]
+    ed = dt.date.fromisoformat(exec_d).strftime('%d.%m')
     if konto["ordre"]:
-        headline = f"{len(konto['ordre'])} ordre til {dt.date.fromisoformat(exec_d).strftime('%d.%m')}"
+        headline = f"{len(konto['ordre'])} ordre til {ed}"
     else:
         headline = "Ingen ordre"
     nb, nb2 = neste_bytte.strftime("%d.%m"), neste_handelsdag(neste_bytte).strftime("%d.%m")
     if konto["ordre"]:
-        summary = f"{len(konto['ordre'])} ordre til åpning {dt.date.fromisoformat(exec_d).strftime('%d.%m')}. Etterpå holdes 15 aksjer til neste bytte {nb2}."
+        summary = f"{len(konto['ordre'])} ordre til åpning {ed}"
+        if ventende:
+            vt = ", ".join(o["ticker"].replace(".OL", "") for o in ventende[:3])
+            summary += f" (venter fra før: {vt}, ingen kurs)"
+        summary += f". Neste bytte {nb} etter stengning, ordre til åpning {nb2}."
     else:
         summary = f"Om måneden sluttet i dag: {len(ut_naa)} av {len(konto['posisjoner'])} byttes"
         if nk:

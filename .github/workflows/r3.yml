@@ -1,11 +1,9 @@
 name: R3 papirhandel
 on:
   schedule:
-    # Oslo stenger 16:25 norsk tid. Flere forsøk fordi GitHub ofte forsinker planlagte jobber.
-    - cron: "41 16 * * 1-5"
-    - cron: "19 18 * * 1-5"
-    - cron: "53 19 * * 1-5"
-    - cron: "37 21 * * 1-5"
+    # Oslo stenger 16:25 norsk tid (15:25 UTC vinter). Forsøk hvert 20. min fra 16:07 til 21:47 UTC,
+    # fordi GitHub ofte forsinker eller dropper planlagte jobber. Motoren er idempotent.
+    - cron: "7,27,47 16-21 * * 1-5"
   workflow_dispatch: {}
 permissions:
   contents: write
