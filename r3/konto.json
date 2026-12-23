@@ -83,10 +83,10 @@
    "laget": "2026-12-16",
    "grunn": "Startbeholdning",
    "est_kurs": 17.87,
-   "merknad": "ikke fylt 2026-12-22: mangler åpningskurs"
+   "merknad": "ikke fylt 2026-12-23: mangler åpningskurs"
   }
  ],
- "behandlet_til": "2026-12-22",
+ "behandlet_til": "2026-12-23",
  "bench_start": 2056.55005,
  "siste_bytte": "2026-11-30",
  "merknad": "R3 papirhandel. Start med beholdningen fra testen per 30.11.2026."
