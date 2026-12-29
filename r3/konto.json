@@ -1,7 +1,7 @@
 {
  "start": "2026-12-17",
  "start_kapital": 100000.0,
- "kontanter": 7573.027189999992,
+ "kontanter": 6306.329989999991,
  "posisjoner": {
   "B2I.OL": {
    "antall": 280,
@@ -72,21 +72,15 @@
    "antall": 7,
    "kost": 6414.6075,
    "kjopt": "2026-12-17"
+  },
+  "2020.OL": {
+   "antall": 372,
+   "kost": 1266.6972,
+   "kjopt": "2026-12-28"
   }
  },
- "ordre": [
-  {
-   "ticker": "2020.OL",
-   "side": "kjøp",
-   "antall": 372,
-   "dato": "2026-12-17",
-   "laget": "2026-12-16",
-   "grunn": "Startbeholdning",
-   "est_kurs": 17.87,
-   "merknad": "ikke fylt 2026-12-23: mangler åpningskurs"
-  }
- ],
- "behandlet_til": "2026-12-23",
+ "ordre": [],
+ "behandlet_til": "2026-12-29",
  "bench_start": 2056.55005,
  "siste_bytte": "2026-11-30",
  "merknad": "R3 papirhandel. Start med beholdningen fra testen per 30.11.2026."
