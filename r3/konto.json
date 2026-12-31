@@ -79,9 +79,55 @@
    "kjopt": "2026-12-28"
   }
  },
- "ordre": [],
- "behandlet_til": "2026-12-29",
+ "ordre": [
+  {
+   "ticker": "WWI.OL",
+   "side": "selg",
+   "antall": 7,
+   "dato": "2027-01-04",
+   "laget": "2026-12-30",
+   "est_kurs": 1012.0,
+   "grunn": "Ut, rang 54/119"
+  },
+  {
+   "ticker": "2020.OL",
+   "side": "selg",
+   "antall": 372,
+   "dato": "2027-01-04",
+   "laget": "2026-12-30",
+   "est_kurs": 3.5,
+   "grunn": "Ut av universet"
+  },
+  {
+   "ticker": "CMBTO.OL",
+   "side": "kjøp",
+   "antall": 32,
+   "dato": "2027-01-04",
+   "laget": "2026-12-30",
+   "est_kurs": 219.0,
+   "grunn": "Ny, rang 6/119"
+  },
+  {
+   "ticker": "HUNT.OL",
+   "side": "selg",
+   "antall": 31,
+   "dato": "2027-01-04",
+   "laget": "2026-12-30",
+   "est_kurs": 34.65,
+   "grunn": "Lik vekt"
+  },
+  {
+   "ticker": "VTURA.OL",
+   "side": "kjøp",
+   "antall": 212,
+   "dato": "2027-01-04",
+   "laget": "2026-12-30",
+   "est_kurs": 33.9,
+   "grunn": "Ny, rang 7/119"
+  }
+ ],
+ "behandlet_til": "2026-12-30",
  "bench_start": 2056.55005,
- "siste_bytte": "2026-11-30",
+ "siste_bytte": "2026-12-30",
  "merknad": "R3 papirhandel. Start med beholdningen fra testen per 30.11.2026."
 }

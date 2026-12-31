@@ -54,22 +54,71 @@
    "kjopt": "2026-12-17"
   }
  },
- "ordre": [],
+ "ordre": [
+  {
+   "ticker": "WAWI.OL",
+   "side": "selg",
+   "antall": 61,
+   "dato": "2027-01-04",
+   "est_kurs": 181.4,
+   "grunn": "Ut, rang 39"
+  },
+  {
+   "ticker": "FRO.OL",
+   "side": "selg",
+   "antall": 2,
+   "dato": "2027-01-04",
+   "est_kurs": 546.8,
+   "grunn": "Lik vekt"
+  },
+  {
+   "ticker": "GOD.OL",
+   "side": "kjøp",
+   "antall": 213,
+   "dato": "2027-01-04",
+   "est_kurs": 17.8,
+   "grunn": "Lik vekt"
+  },
+  {
+   "ticker": "HUNT.OL",
+   "side": "selg",
+   "antall": 35,
+   "dato": "2027-01-04",
+   "est_kurs": 34.65,
+   "grunn": "Lik vekt"
+  },
+  {
+   "ticker": "OET.OL",
+   "side": "selg",
+   "antall": 1,
+   "dato": "2027-01-04",
+   "est_kurs": 963.0,
+   "grunn": "Lik vekt"
+  },
+  {
+   "ticker": "SUBC.OL",
+   "side": "kjøp",
+   "antall": 27,
+   "dato": "2027-01-04",
+   "est_kurs": 413.6,
+   "grunn": "Ny, rang 2"
+  }
+ ],
  "valg": [
   "HUNT.OL",
-  "SMOP.OL",
   "OET.OL",
-  "FRO.OL",
-  "DNO.OL",
-  "WAWI.OL",
-  "HSHP.OL",
   "CMBTO.OL",
+  "GOD.OL",
+  "FRO.OL",
+  "SMOP.OL",
+  "HSHP.OL",
+  "DNO.OL",
   "HAUTO.OL",
-  "GOD.OL"
+  "SUBC.OL"
  ],
  "filter": false,
- "behandlet_til": "2026-12-29",
+ "behandlet_til": "2026-12-30",
  "bench_start": 2056.55005,
- "siste_bytte": "2026-11-30",
+ "siste_bytte": "2026-12-30",
  "merknad": "K2 papirhandel. Start med K2-valget per 2026-11-30 (bufferhistorikk fra 2025-01-01)."
 }
